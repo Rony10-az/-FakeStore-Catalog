@@ -44,4 +44,4 @@ npm run build
 
 - **Deploy**: _pendiente_
 - **Video de demostración**: _pendiente_
-# FakesStore
+
